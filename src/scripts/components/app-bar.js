@@ -12,7 +12,7 @@ class AppBar extends HTMLElement {
     this.innerHTML = `
       <nav class="app-bar">
         <div class="app-bar__brand">
-          <a href="#/home" class="app-bar__logo">
+          <a href="#/" class="app-bar__logo">
             <img src="/images/logo.png" alt="WhereStory Logo" height="40">
           </a>
         </div>
